@@ -64,7 +64,7 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=arthurxtv&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="Arthur's GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=arthurxtv&show_icons=true&hide_rank=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="Arthur's GitHub Stats" />
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=arthurxtv&layout=compact&langs_count=6&hide=c&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
