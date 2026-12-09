@@ -1,8 +1,8 @@
-<h1 align="center">Hi 👋, I'm Arthur Morais</h1>
+<h1 align="center">Hi 👋, I'm Arthur Taveira de Morais</h1>
 
 <p align="center">
-  <strong>🚀 Full-Stack & Mobile Developer | CEFET-MG</strong><br/>
-  📍 Belo Horizonte, Brazil 🇧🇷
+  <strong>🚀 Full-Stack & Mobile Developer | Technical in Informatics (CEFET-MG)</strong><br/>
+  📍 Belo Horizonte, MG — Brazil 🇧🇷
 </p>
 
 <p align="center">
@@ -21,11 +21,19 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 Completed **Technical High School in Informatics** at **CEFET-MG** (2024–2026)
-- 📱 Creator of **NutriTrack** — full-stack mobile app for nutrition & habit tracking with AI food recognition (Google Gemini API)
-- 💼 Currently looking for a **Software Development / IT Internship**
-- 💬 Ask me about **TypeScript, React Native, Node.js, Java, C++, or PHP**
-- 🌐 Fluent in **Portuguese (Native)** and **English (C1)**
+- 🎓 Graduated in **Technical High School in Informatics** at **CEFET-MG** (2024–2026)
+- 📱 Creator of **NutriTrack** — full-stack mobile app for nutrition & habit tracking powered by **Google Gemini API**
+- 🎯 Currently seeking a **Software Development or IT Internship** to apply full-stack and mobile skills in real-world products
+- 💬 Ask me about **TypeScript, React Native, Expo, Node.js, PostgreSQL, Java, C++, or PHP**
+- 🌐 Fluent in **Portuguese (Native)** and **English (C1 — Number One Idiomas)**
+
+---
+
+### 🚀 Featured Projects & Highlights
+
+- 📱 **NutriTrack (TCC · CEFET-MG, 2026):** End-to-end mobile application for meal, hydration, and goal tracking featuring AI food photo recognition (Google Gemini API), JWT & bcrypt authentication, password recovery, and Yup validation. Built with **React Native, Expo, Node.js, Express, TypeScript, PostgreSQL & Knex.js**, deployed on **Render**.
+- 🤝 **Cefestival (Leadership · CEFET-MG):** Coordinated and managed a team of ~30 participants, strengthening organization, conflict resolution, and team communication.
+- 💻 **Academic & Software Projects (2024–2026):** Practical applications and algorithms developed in **C++, Java, JavaScript, TypeScript, and PHP**.
 
 ---
 
@@ -61,25 +69,39 @@
 </p>
 
 <p align="center">
+  <img src="https://streak-stats.demolab.com/?user=arthurxtv&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=arthurxtv&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" />
+</p>
+
+<p align="center">
   <em>"Always building, always learning — turning ideas into clean, working software."</em>
 </p>
 
 ---
 
-<h1 align="center">Olá 👋, eu sou o Arthur Morais</h1>
+<h1 align="center">Olá 👋, eu sou o Arthur Taveira de Morais</h1>
 
 <p align="center">
-  <strong>🚀 Desenvolvedor Full-Stack & Mobile | CEFET-MG</strong><br/>
-  📍 Belo Horizonte, Brasil 🇧🇷
+  <strong>🚀 Desenvolvedor Full-Stack & Mobile | Técnico em Informática (CEFET-MG)</strong><br/>
+  📍 Belo Horizonte, MG — Brasil 🇧🇷
 </p>
 
 ### 👨‍💻 Sobre Mim
 
 - 🎓 Formado no **Ensino Médio Integrado ao Técnico em Informática** pelo **CEFET-MG** (2024–2026)
-- 📱 Criador do **NutriTrack** — aplicativo mobile full-stack para acompanhamento nutricional e de hábitos com reconhecimento de alimentos por IA (Google Gemini API)
-- 💼 Em busca de uma oportunidade de **Estágio em Desenvolvimento de Software ou TI**
-- 💬 Pode me chamar para falar sobre **TypeScript, React Native, Node.js, Java, C++ ou PHP**
-- 🌐 Fluente em **Português (Nativo)** e **Inglês (C1)**
+- 📱 Criador do **NutriTrack** — aplicativo mobile full-stack para acompanhamento nutricional e de hábitos com reconhecimento de alimentos por IA (**Google Gemini API**)
+- 🎯 Em busca de uma oportunidade de **Estágio em Desenvolvimento de Software ou TI** para aplicar habilidades full-stack e mobile em produtos reais
+- 💬 Pode me chamar para falar sobre **TypeScript, React Native, Expo, Node.js, PostgreSQL, Java, C++ ou PHP**
+- 🌐 Fluente em **Português (Nativo)** e **Inglês (C1 — Number One Idiomas)**
+
+### 🚀 Projetos & Experiências em Destaque
+
+- 📱 **NutriTrack (TCC · CEFET-MG, 2026):** Aplicativo mobile completo para registro de refeições, hidratação e metas, com reconhecimento de alimentos por foto via IA (Google Gemini API), autenticação JWT/bcrypt, recuperação de senha e validação com Yup. Desenvolvido com **React Native, Expo, Node.js, Express, TypeScript, PostgreSQL e Knex.js**, com deploy no **Render**.
+- 🤝 **Cefestival (Liderança · CEFET-MG):** Coordenação e gestão de uma equipe de ~30 participantes, desenvolvendo organização, liderança e comunicação em equipe.
+- 💻 **Projetos Acadêmicos & Software (2024–2026):** Aplicações e algoritmos práticos desenvolvidos em **C++, Java, JavaScript, TypeScript e PHP**.
 
 ### 💻 Principais Tecnologias
 
