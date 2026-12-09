@@ -65,11 +65,7 @@
 
 <p align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=arthurxtv&show_icons=true&hide_rank=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="Arthur's GitHub Stats" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=arthurxtv&layout=compact&langs_count=6&hide=c&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=arthurxtv&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=arthurxtv&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <p align="center">
