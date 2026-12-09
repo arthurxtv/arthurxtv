@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Arthur Taveira de Morais</h1>
+<h1 align="center">Hi 👋, I'm Arthur Morais</h1>
 
 <p align="center">
   <strong>🚀 Full-Stack & Mobile Developer | CEFET-MG</strong><br/>
@@ -56,8 +56,8 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=arthurxtv&show_icons=true&theme=tokyonight&hide_border=true" alt="Arthur's GitHub Stats" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=arthurxtv&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=arthurxtv&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="Arthur's GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=arthurxtv&layout=compact&langs_count=6&hide=c&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
@@ -66,7 +66,7 @@
 
 ---
 
-<h1 align="center">Olá 👋, eu sou o Arthur Taveira de Morais</h1>
+<h1 align="center">Olá 👋, eu sou o Arthur Morais</h1>
 
 <p align="center">
   <strong>🚀 Desenvolvedor Full-Stack & Mobile | CEFET-MG</strong><br/>
