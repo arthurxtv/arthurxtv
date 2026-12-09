@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Arthur Morais</h1>
+<h1 align="center">Hi 👋, I'm Arthur Taveira de Morais</h1>
 
 <p align="center">
   <strong>🚀 Full-Stack & Mobile Developer | CEFET-MG</strong><br/>
@@ -66,7 +66,7 @@
 
 ---
 
-<h1 align="center">Olá 👋, eu sou o Arthur Morais</h1>
+<h1 align="center">Olá 👋, eu sou o Arthur Taveira de Morais</h1>
 
 <p align="center">
   <strong>🚀 Desenvolvedor Full-Stack & Mobile | CEFET-MG</strong><br/>
